@@ -17,10 +17,10 @@
 ### Best things in life:
 * Your mama's Schnitzel ❌
 * Rust code compiles down ❎
-* ❤️ Cats, Pho soup, and reading
+
+❤️ Cats, Pho soup, and reading
 
 <br>
-
 🔥 Certified expert at making awful GitHub profiles.<br>
 😠 I hate vibe coding because AI can't do anything and I break my code every single time I try to change the world with it.
 
