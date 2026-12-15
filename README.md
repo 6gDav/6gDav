@@ -24,6 +24,8 @@
 🔥 Certified expert at making awful GitHub profiles.<br>
 😠 I hate vibe coding because AI can't do anything and I break my code every single time I try to change the world with it.
 
+<hr>
+
 <p align="center">
   <img alt="Coding" width="400" src="https://c.tenor.com/GiUbb4qg_vwAAAAd/tenor.gif">
 </p>
